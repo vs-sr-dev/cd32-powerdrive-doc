@@ -1,0 +1,138 @@
+rmenus image 103232 bytes, base $155000: 121 records of exactly five label pointers; 6 pointer tables (lengths 8,40,7,7,10,8); 243 single pointers (code references)
+records whose five pointers are one and the same: 39
+  EN: distinct labels 116, blank labels  1
+  FR: distinct labels 116, blank labels  1, pointer shared with EN in 48 of 121 records
+  DE: distinct labels 116, blank labels  1, pointer shared with EN in 46 of 121 records
+  ES: distinct labels 115, blank labels  1, pointer shared with EN in 40 of 121 records
+  IT: distinct labels 115, blank labels  1, pointer shared with EN in 41 of 121 records
+label pool spans image offsets 0x151C8 .. 0x1859C; records span 0x151B4 .. 0x18566
+
+table at 0x03A3A (8 pointers): |00028000| |00028000| |00028000| |00028000| |00028000| |00028000| |00028000| |00028000|
+table at 0x05AC6 (40 pointers): |1     N AAA   000.00   PTS:L| |2     N BBB   000.00   PTS:L| |3     N CCC   000.00   PTS:L| |4     N DDD   000.00   PTS:L| |5     N EEE   000.00   PTS:L| |6     N FFF   000.00   PTS:L| |7     N GGG   000.00   PTS:L| |8     N HHH   000.00   PTS:L| |N AAA   000.00   PTS:L| |N BBB   000.00   PTS:L| |N CCC   000.00   PTS:L| |N DDD   000.00   PTS:L| |N EEE   000.00   PTS:L| |N FFF   000.00   PTS:L| |N GGG   000.00   PTS:L| |N HHH   000.00   PTS:L| |AAA   000.00   PTS:L| |BBB   000.00   PTS:L| |CCC   000.00   PTS:L| |DDD   000.00   PTS:L| |EEE   000.00   PTS:L| |FFF   000.00   PTS:L| |GGG   000.00   PTS:L| |HHH   000.00   PTS:L| |000.00   PTS:L| |000.00   PTS:L| |000.00   PTS:L| |000.00   PTS:L| |000.00   PTS:L| |000.00   PTS:L| |000.00   PTS:L| |000.00   PTS:L| |PTS:L| |PTS:L| |PTS:L| |PTS:L| |PTS:L| |PTS:L| |PTS:L| |PTS:L|
+table at 0x077E6 (7 pointers): |--------------------| |MINI COOPER S| |FIAT CINQUECENTO TURBO| |RENAULT CLIO WILLIAMS| |VAUXHALL ASTRA GSI 16V| |FORD ESCORT RS COSWORTH| |TOYOTA CELICA TURBO 4WD|
+table at 0x078AA (7 pointers): |--------------------| |00025000| |00027000| |00034000| |00038000| |00062000| |00065000|
+table at 0x15430 (10 pointers): |COURSE RECORD 0:00:00| |KILOMETRAGE 0:00:00| |RUNDENREKORD 0:00:00| |RECORD DE CIRCUITO 0:00:00| |RECORD DI PISTA 0:00:00| |0:00:00| |0:00:00| |0:00:00| |0:00:00| |0:00:00|
+table at 0x17A84 (8 pointers): |PLA| |PLB| |PLC| |PLD| |PLE| |PLF| |PLG| |PLH|
+
+rec     EN                       FR                       DE                       ES                       IT                      
+0x151B4 |GAME OPTIONS|           |OPTIONS DU JEU|         |SPIELOPTIONEN|          |OPCIONES|               |OPZIONI DI GIOCO|      
+0x15236 |ENTRY FEE 000000000|    |ENTREE   000000000|     |EINTRITT 000000000|     |ENTRADA  000000000|     |TARIFFA  000000000|    
+0x152B0 |000000000|              |000000000|              |000000000|              |000000000|              |000000000|             
+0x152CC |FUNDS 000000000|        |FONDS 000000000|        |FONDS 000000000|        |FONDOS 000000000|       |FONDI000000000|        
+0x15336 |000000000|              |000000000|              |000000000|              |000000000|              |000000000|             
+0x15460 |COURSE RECORD 0:00:00|  |KILOMETRAGE 0:00:00|    |RUNDENREKORD 0:00:00|   |RECORD DE CIRCUITO 0:00:00| |RECORD DI PISTA 0:00:00|
+0x15518 |PASSWORD|               |MOT DE PASSE|           |PASSWORT|               |CONTRASENA|             |PAROLA DORDINE|        
+0x15584 ||                       ||                       ||                       ||                       ||                      
+0x155CA |ENTER NAME|             |ENTRER NOM|             |NAME EINGEBEN|          |ENTRE SU NOMBRE|        |IMMETTI NOME|          
+0x15630 |PLAYER|                 |JOUEUR|                 |SPIELER|                |JUGADOR|                |GIOCATOR|              
+0x1567A |1|                      |1|                      |1|                      |1|                      |1|                     
+0x156A0 |AAA|                    |AAA|                    |AAA|                    |AAA|                    |AAA|                   
+0x156D0 |PLAYER|                 |JOUEUR|                 |SPIELER|                |JUGADOR|                |GIOCATOR|              
+0x156EC |1|                      |1|                      |1|                      |1|                      |1|                     
+0x1570A |ZZZ|                    |ZZZ|                    |ZZZ|                    |ZZZ|                    |ZZZ|                   
+0x1574E |VEHICLE GROUP : N|      |GROUPE VEHICULES : N|   |FAHRZEUGGRUPPE : N|     |GRUPO DE VEHICULO: N|   |VEICOLO GRUPPO : N|    
+0x157CC |VEHICLE TYPE :|         |TYPE DE VEHICULE :|     |FAHRZEUGTYP :|          |TIPO VEHICULO:|         |VEICOLO TIPO :|        
+0x15836 |SELECT VEHICLE,XXX|     |CHOISIR VEHICULE,|      |FAHRZEUG WAHLEN,|       |SELECCIONE VEHICULO,|   |SELEZIONA VEICOLO,|    
+0x158C8 |FIAT CINQUENCENTO TURBO| |FIAT CINQUENCENTO TURBO| |FIAT CINQUENCENTO TURBO| |FIAT CINQUENCENTO TURBO| |FIAT CINQUENCENTO TURBO|
+0x158FC |COST $27000|            |COUT $27000|            |KOSTEN $27000|          |COSTO $27000|           |COSTO $27000|          
+0x15950 |$27000|                 |$27000|                 |$27000|                 |$27000|                 |$27000|                
+0x1596C |CURRENT VEHICLE TYPE :| |TYPE DE VEHICULE :|     |AKTUELLE FAHRZEUGTYP :| |TIPO VEHICULO ACTUAL :| |TIPO ATTUALE :|        
+0x159F0 |MINI COOPER S|          |MINI COOPER S|          |MINI COOPER S|          |MINI COOPER S|          |MINI COOPER S|         
+0x15A24 |FUNDS 000000000|        |FONDS 000000000|        |FONDS 000000000|        |FONDOS 000000000|       |FONDI 000000000|       
+0x15A8A |000000000|              |000000000|              |000000000|              |000000000|              |000000000|             
+0x15AE2 |PASSWORD|               |MOT DE PASSE|           |PASSWORT|               |CONTRASENA|             |PAROLA DORDINE|        
+0x15B7C |YOU FINISHED 2ND|       |TERMINE 2ND|            |ZU ENDE 2ND|            |HASLLEGADO 2ND|         |YOU FINISHED 2ND|      
+0x15BEC |YOU FINISHED 1ST|       |TERMINE 1ST|            |ZU ENDE 1ST|            |HASLLEGADO 1ST|         |YOU FINISHED 1ST|      
+0x15C54 |000000000|              |000000000|              |000000000|              |000000000|              |000000000|             
+0x15C70 |BONUS 000000000|        |BONUS 000000000|        |BONUS 000000000|        |BONO000000000|          |BONUS 000000000|       
+0x15CBE |STAGE  RESULTS|         |PERFORMANCES|           |ERGEBNISSE|             |RESULTADO|              |RESULTATO|             
+0x15D26 |COURSE RECORD|          |KILOMETRAGE|            |RUNDENREKORD|           |RECORD DE CIRCUITO|     |RECORD DI PISTA|       
+0x15DB6 |043.23  REC|            |043.23  REC|            |043.23  REC|            |043.23  REC|            |043.23  REC|           
+0x15DE0 |020.23  NEW|            |020.23  NEW|            |020.23  NEW|            |020.23  NEW|            |020.23  NEW|           
+0x15E0A |000000000|              |000000000|              |000000000|              |000000000|              |000000000|             
+0x15E32 |QUALIFICATION BONUS 000000000| |BONUS 000000000|        |QUALIFIKATIONSBONUS 000000000| |BONO DE CALIFICACION 000000000| |QUAIFICARTI BONUS000000000|
+0x15ED8 |000000000|              |000000000|              |000000000|              |000000000|              |000000000|             
+0x15EF4 |YOU HAVE FAILED|        |VOUS AVEZ ECHEC|        |AUSSCHIEDEN|            |TIENES FALLADO|         |NON SEI RIUSCITO|      
+0x15F6A |TO  QUALIFY|            |SE QUALIFIER|           |QUALIFIZIEREN|          |A CALIFICA|             |A QUALIFICARTI|        
+0x15FD6 |FUNDS 000000000|        |FONDS 000000000|        |FONDS 000000000|        |FUNDOS000000000|        |FONDI 000000000|       
+0x1603A |000000000|              |000000000|              |000000000|              |000000000|              |000000000|             
+0x16082 |PLACINGS|               |PERFORMANCES|           |PLAZIERUNG|             |RESULTADO|              |CLASSIFICHE|           
+0x160E4 |POS    PLAYER   TIME     PTS| |POS    JOUEUR   TEMPS    PTS| |POS    SPIELER  ZEIT     PTS| |POS    JUGADOR TIEMPO    PTS| |POS    GIOCATOR TEMPO    PTS|
+0x16192 |1     N AAA   000.00   PTS:L| |1     N AAA   000.00   PTS:L| |1     N AAA   000.00   PTS:L| |1     N AAA   000.00   PTS:L| |1     N AAA   000.00   PTS:L|
+0x161CC |2     N BBB   000.00   PTS:L| |2     N BBB   000.00   PTS:L| |2     N BBB   000.00   PTS:L| |2     N BBB   000.00   PTS:L| |2     N BBB   000.00   PTS:L|
+0x16206 |3     N CCC   000.00   PTS:L| |3     N CCC   000.00   PTS:L| |3     N CCC   000.00   PTS:L| |3     N CCC   000.00   PTS:L| |3     N CCC   000.00   PTS:L|
+0x16240 |4     N DDD   000.00   PTS:L| |4     N DDD   000.00   PTS:L| |4     N DDD   000.00   PTS:L| |4     N DDD   000.00   PTS:L| |4     N DDD   000.00   PTS:L|
+0x1627A |5     N EEE   000.00   PTS:L| |5     N EEE   000.00   PTS:L| |5     N EEE   000.00   PTS:L| |5     N EEE   000.00   PTS:L| |5     N EEE   000.00   PTS:L|
+0x162B4 |6     N FFF   000.00   PTS:L| |6     N FFF   000.00   PTS:L| |6     N FFF   000.00   PTS:L| |6     N FFF   000.00   PTS:L| |6     N FFF   000.00   PTS:L|
+0x162EE |7     N GGG   000.00   PTS:L| |7     N GGG   000.00   PTS:L| |7     N GGG   000.00   PTS:L| |7     N GGG   000.00   PTS:L| |7     N GGG   000.00   PTS:L|
+0x16328 |8     N HHH   000.00   PTS:L| |8     N HHH   000.00   PTS:L| |8     N HHH   000.00   PTS:L| |8     N HHH   000.00   PTS:L| |8     N HHH   000.00   PTS:L|
+0x163F2 |FUNDS|                  |FONDS|                  |FONDS|                  |FONDOS|                 |FONDI|                 
+0x16428 |000000000|              |000000000|              |000000000|              |000000000|              |000000000|             
+0x1644E |COST|                   |COUT|                   |KOSTEN|                 |COSTO|                  |COSTO|                 
+0x16488 |000000000|              |000000000|              |000000000|              |000000000|              |000000000|             
+0x164AE |VEHICLE COMPONENT CHECK| |VEHICULE VERIFICATION|  |FAHRZEUGKONTROLLE|      |COMPONENTES DEL VEHICULO| |COMPONENTI VEICOLO|    
+0x16536 |ENGINE DAMAGE|          |DEGATS MOTEUR|          |MOTORSCHADEN|           |DANO DEL MOTOR|         |GUASTO AL MOTORE|      
+0x1659C |TYRE DAMAGE|            |DEGATS PNEUS|           |REIFENSCHADEN|          |DANO DE RUEDAS|         |GUASTO ALLE RUOTE|     
+0x16600 |SHOCK DAMAGE|           |DEGATS CHOC|            |SCHOCK|                 |DANO POR IMPACTOS|      |AMMORTIZZATORI|        
+0x1665E |GEARTRAIN DAMAGE|       |DEGATS TRANSMISS|       |GETRIEBESCHADEN|        |DANO DE MARCHAS|        |GUASTO ALLE MARCE|     
+0x166CE |SPOTLIGHT DAMAGE|       |PHARE AUX ENDOMM|       |LICHT BESCHADIGT|       |LOCALIZAR DANOS|        |GUASTO AI FARI|        
+0x1673C |XX%|                    |XX%|                    |XX%|                    |XX%|                    |XX%|                   
+0x1675C |XX%|                    |XX%|                    |XX%|                    |XX%|                    |XX%|                   
+0x1677C |XX%|                    |XX%|                    |XX%|                    |XX%|                    |XX%|                   
+0x1679C |XX%|                    |XX%|                    |XX%|                    |XX%|                    |XX%|                   
+0x167BC |XX%|                    |XX%|                    |XX%|                    |XX%|                    |XX%|                   
+0x16810 |CONGRATULATIONS|        |FELICITATIONS|          |GLUCKENWUNSCH|          |JENHORABUENA|           |CONGRATULAZIONI|       
+0x1687E |YOU ARE THE NEW|        |LE NOUVEAU|             |SIE SIND DER NEUE|      |NUEVO|                  |SEI IL NUOVO|          
+0x168E6 |WORLD  CHAMPION|        |CHAMPION DU MONDE|      |WELTMEISTER|            |CAMPEON MUNDIAL|        |CAMPIONE DEL MONDO|    
+0x16978 |CONGRATULATIONS|        |FELICITATIONS|          |HERZLICHEN GLUCKENWUNSCH| |JENHORABUENA|           |CONGRATULAZIONI|       
+0x169FA |YOU ARE THE NEW WORLD CHAMPION| |VOUS ETES LE NOUVEAU CHAMPION DU MONDE| |SIE SIND DER NEUE WELTMEISTER| |NUEVO CAMPEON MUNDIAL|  |SEI IL NUOVO CAMPIONE DEL MONDO|
+0x16AC6 |YOUR COMBINED TIME WAS....| |TEMPS....|              |ZEIT....|               |TIEMPO....|             |TEMPO....|             
+0x16B44 |AA:AA:AA|               |AA:AA:AA|               |AA:AA:AA|               |AA:AA:AA|               |AA:AA:AA|              
+0x16B7A |PRACTICE|               |ENTRAINEMENT|           |UBEN|                   |ENSAYO|                 |ALLENAMENTO|           
+0x16BCE |CAR TYPE:|              |CHOISIR VEHICULE:|      |FAHRZEUG WAHLEN:|       |SELECCIONE VEHICULO:|   |SELEZIONA VEICOLO:|    
+0x16C40 |MINI COOPER S|          |MINI COOPER S|          |MINI COOPER S|          |MINI COOPER S|          |MINI COOPER S|         
+0x16C7C |COURSE RECORDS|         |KILOMETRAGE|            |RUNDENREKORD|           |RECORD DE CIRCUITO|     |I RECORD DI PISTA|     
+0x16CF6 |CREDITS|                |CREDITS|                |CREDITS|                |CREDITS|                |CREDITS|               
+0x16D2A |COURSE RECORD     : 00:00:00| |KILOMETRAGE       : 00:00:00| |RUNDENREKORD      : 00:00:00| |RECORD DE CIRCUITO: 00:00:00| |RECORD DIO PISTA  : 00:00:00|
+0x16DDC |RECORD HOLDER     : AAA| |NOM               : AAA| |NAME              : AAA| |NOMBRE            : AAA| |NOME              : AAA|
+0x16E76 |QUALIFYING TIME   : 00:00:00| |TEMPS SE QUALIFIER: 00:00:00| |QUALIFIKATION ZEIT: 00:00:00| |CAILIFICATION ZEIT: 00:00:00| |QUALIFICARTI TEMPO: 00:00:00|
+0x16F3C |AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA| |AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA| |AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA| |AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA| |AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA|
+0x16F80 |BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB| |BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB| |BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB| |BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB| |BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB|
+0x16FC4 |CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC| |CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC| |CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC| |CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC| |CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC|
+0x17008 |DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD| |DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD| |DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD| |DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD| |DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD|
+0x170AC |AAAAAAAAAAAAA|          |AAAAAAAAAAAAA|          |AAAAAAAAAAAAA|          |AAAAAAAAAAAAA|          |AAAAAAAAAAAAA|         
+0x170D8 |BBBBBBBBBBBBB|          |BBBBBBBBBBBBB|          |BBBBBBBBBBBBB|          |BBBBBBBBBBBBB|          |BBBBBBBBBBBBB|         
+0x17104 |CCCCCCCCCCCCC|          |CCCCCCCCCCCCC|          |CCCCCCCCCCCCC|          |CCCCCCCCCCCCC|          |CCCCCCCCCCCCC|         
+0x17130 |DDDDDDDDDDDDD|          |DDDDDDDDDDDDD|          |DDDDDDDDDDDDD|          |DDDDDDDDDDDDD|          |DDDDDDDDDDDDD|         
+0x1715C |EEEEEEEEEEEEE|          |EEEEEEEEEEEEE|          |EEEEEEEEEEEEE|          |EEEEEEEEEEEEE|          |EEEEEEEEEEEEE|         
+0x17188 |FFFFFFFFFFFFF|          |FFFFFFFFFFFFF|          |FFFFFFFFFFFFF|          |FFFFFFFFFFFFF|          |FFFFFFFFFFFFF|         
+0x171B4 |GGGGGGGGGGGGG|          |GGGGGGGGGGGGG|          |GGGGGGGGGGGGG|          |FFFFFFFFFFFFF|          |FFFFFFFFFFFFF|         
+0x171E0 |HHHHHHHHHHHHH|          |HHHHHHHHHHHHH|          |HHHHHHHHHHHHH|          |HHHHHHHHHHHHH|          |HHHHHHHHHHHHH|         
+0x1734A |START GAME|             |DEBUT DU JEU|           |SPIELBEGINNEN|          |COMIENZA JUEGO|         |AVVIA  GIOCO|          
+0x173C4 |PASSWORD|               |MOT DE PASSE|           |PASSWORT|               |CONTRASENA|             |PAROLA DORDINE|        
+0x17438 |OPTIONS|                |OPTIONS|                |OPTIONEN|               |OPCIONES|               |OPZIONI|               
+0x1749C |PRACTICE|               |ENTRAINEMENT|           |UBEN|                   |ENSAYO|                 |ALLENAMENTO|           
+0x1750A |CNTRL   ROTATIONAL|     |COMMANDES ROTATION|     |STEUERUNG ROTATION|     |CNTRL   ROTACIONAL|     |CNTRL   ROTAZIONALE|   
+0x175FC |SOUND FX       ON|      |EFFETS SON     ON|      |EFFEKTE        AN|      |SONIDO         ON|      |SONORI         ON|     
+0x176DE |MUSIC          ON|      |MUSIQUE        ON|      |MUSIK          AN|      |MUSICA         ON|      |MUSICA         ON|     
+0x1779C |PLAYERS        1|       |JOUEURS        1|       |SPIELER        1|       |JUGADORES      1|       |GIOCATORI      1|      
+0x17ADE |GUIDES        OFF|      |FLECHES       OFF|      |LEITPLANKE    OFF|      |FLECHAS       OFF|      |GUIDE         OFF|     
+0x17BC0 |EXIT|                   |SORTIR|                 |AUSGANG|                |SAL|                    |ESCI|                  
+0x17CAA |VIEW|                   |AFFICHE|                |ANSICHT|                |VER|                    |VISUAL|                
+0x17D06 |EXIT|                   |SORTIR|                 |AUSGANG|                |SAL|                    |ESCI|                  
+0x17D7A |BUY|                    |ACHETER|                |KAUFEN|                 |COMPRAR|                |COMPRARE|              
+0x1815A |REPAIR|                 |REPAIR|                 |REPAIR|                 |REPARA|                 |RIPARA|                
+0x181A8 |REPAIR|                 |REPAIR|                 |REPAIR|                 |REPARA|                 |RIPARA|                
+0x181D6 |REPAIR|                 |REPAIR|                 |REPAIR|                 |REPARA|                 |RIPARA|                
+0x18204 |REPAIR|                 |REPAIR|                 |REPAIR|                 |REPARA|                 |RIPARA|                
+0x18232 |REPAIR|                 |REPAIR|                 |REPAIR|                 |REPARA|                 |RIPARA|                
+0x18260 |EXIT|                   |SORTIR|                 |AUSGANG|                |SAL|                    |ESCI|                  
+0x182B0 |SELECT|                 |CHOISIR|                |WAHLEN|                 |SELECCIONE|             |SELEZIONA|             
+0x183DA |TIME TRIAL|             |LA MONTRE|              |ZEITFAHREN|             |CONTRARELOJ|            |CALCOLO TM|            
+0x1842C |BONUS|                  |BONUS|                  |BONUS|                  |BONO|                   |BONUS|                 
+0x1844E |ROUND|                  |TOUR|                   |RUNDE|                  |RONDA|                  |GIRO|                  
+0x18490 |EVENT|                  |SHOW|                   |EVENT|                  |EVENTO|                 |AVVEN|                 
+0x184CA |DAY|                    |JOUR|                   |TAG|                    |DIA|                    |GIONRO|                
+0x184FE |NIGHT|                  |NUIT|                   |NACHT|                  |NOCHE|                  |NOTTE|                 
+0x18538 |RALLY CROSS|            |RALLYE|                 |RALLY CROSS|            |RALLY CROSS|            |RALLY CROSS|           
+0x18566 |SKILL TEST|             |TEST|                   |SKILL TEST|             |PRUEBA|                 |ABILITA|               

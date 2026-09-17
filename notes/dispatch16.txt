@@ -1,0 +1,57 @@
+table at off 392 ($188)
+  cmd  0 -> off  1188 ($04A4)  accesses  0  regs   stops {'rts': 1}
+  cmd  1 -> off  1194 ($04AA)  accesses 29  regs $04 $08 $10 $14 $18 $19 $1A $1D $1F $20 $24  stops {'rts': 18}
+  cmd  2 -> off  1240 ($04D8)  accesses 24  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 18}
+  cmd  3 -> off  1266 ($04F2)  accesses 24  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 17}
+  cmd  4 -> off  2200 ($0898)  accesses 27  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 27, 'rewrite': 1}
+  cmd  5 -> off  1710 ($06AE)  accesses 27  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 31, 'rewrite': 1}
+  cmd  6 -> off  1724 ($06BC)  accesses 27  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 31, 'rewrite': 1}
+  cmd  7 -> off  1378 ($0562)  accesses 24  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 24}
+  cmd  8 -> off  1288 ($0508)  accesses  0  regs   stops {'rts': 1}
+  cmd  9 -> off  1314 ($0522)  accesses  0  regs   stops {'rts': 2}
+  cmd 10 -> off  1412 ($0584)  accesses 24  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 21}
+  cmd 11 -> off  1602 ($0642)  accesses 26  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 17}
+  cmd 12 -> off  1654 ($0676)  accesses 24  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 17}
+  cmd 13 -> off  1686 ($0696)  accesses 24  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 19}
+  cmd 14 -> off  4532 ($11B4)  accesses  0  regs   stops {'rts': 1}
+  cmd 15 -> off  1754 ($06DA)  accesses  0  regs   stops {'rts': 4}
+  total by register: $04 x56 $08 x92 $10 x1 $14 x1 $18 x11 $19 x1 $1A x23 $1D x11 $1F x23 $20 x36 $24 x25
+  C2P ($38/$3C) reached: 0
+table at off 15136 ($3B20)
+  cmd  0 -> off 15932 ($3E3C)  accesses  0  regs   stops {'rts': 1}
+  cmd  1 -> off 15938 ($3E42)  accesses 28  regs $04 $08 $10 $14 $18 $19 $1A $1D $1F $20 $24  stops {'rts': 18}
+  cmd  2 -> off 15984 ($3E70)  accesses 23  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 18}
+  cmd  3 -> off 16010 ($3E8A)  accesses 23  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 17}
+  cmd  4 -> off 16954 ($423A)  accesses 26  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 27, 'rewrite': 1}
+  cmd  5 -> off 16484 ($4064)  accesses 26  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 31, 'rewrite': 1}
+  cmd  6 -> off 16498 ($4072)  accesses 26  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 31, 'rewrite': 1}
+  cmd  7 -> off 16122 ($3EFA)  accesses 23  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 25}
+  cmd  8 -> off 16032 ($3EA0)  accesses  0  regs   stops {'rts': 1}
+  cmd  9 -> off 16058 ($3EBA)  accesses  0  regs   stops {'rts': 2}
+  cmd 10 -> off 16156 ($3F1C)  accesses 23  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 22}
+  cmd 11 -> off 16376 ($3FF8)  accesses 25  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 17}
+  cmd 12 -> off 16428 ($402C)  accesses 23  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 17}
+  cmd 13 -> off 16460 ($404C)  accesses 23  regs $04 $08 $18 $1A $1D $1F $20 $24  stops {'rts': 19}
+  cmd 14 -> off 19246 ($4B2E)  accesses  0  regs   stops {'rts': 1}
+  cmd 15 -> off 16528 ($4090)  accesses  0  regs   stops {'rts': 4}
+  total by register: $04 x45 $08 x92 $10 x1 $14 x1 $18 x11 $19 x1 $1A x23 $1D x11 $1F x23 $20 x36 $24 x25
+  C2P ($38/$3C) reached: 0
+table at off 13196 ($338C)
+  cmd  0 -> off 13748 ($35B4)  accesses 28  regs $04 $08 $0C $10 $14 $18 $1C $FFE $7000  stops {'rts': 14}
+  cmd  1 -> off 13748 ($35B4)  accesses 28  regs $04 $08 $0C $10 $14 $18 $1C $FFE $7000  stops {'rts': 14}
+  cmd  2 -> off 13504 ($34C0)  accesses  0  regs   stops {'rts': 1}
+  cmd  3 -> off 13814 ($35F6)  accesses 28  regs $04 $08 $0C $10 $14 $18 $1C $FFE $7000  stops {'rts': 13}
+  cmd  4 -> off 13814 ($35F6)  accesses 28  regs $04 $08 $0C $10 $14 $18 $1C $FFE $7000  stops {'rts': 13}
+  cmd  5 -> off 31859 ($7C73)  accesses  0  regs   stops {'undecodable': 1}
+  cmd  6 -> off 37900 ($940C)  accesses  1  regs $00  stops {'undecodable': 1}
+  cmd  7 -> off 24790 ($60D6)  accesses  0  regs   stops {'undecodable': 2}
+  cmd  8 -> off 13200 ($3390)  accesses  0  regs   stops {'rewrite': 1}
+  cmd  9 -> off 41868 ($A38C)  accesses  0  regs   stops {'undecodable': 1}
+  cmd 10 -> off 24034 ($5DE2)  accesses  0  regs   stops {'undecodable': 1}
+  cmd 11 -> off 32186 ($7DBA)  accesses  2  regs $00  stops {'undecodable': 4}
+  cmd 12 -> off 13438 ($347E)  accesses 28  regs $04 $08 $0C $10 $14 $18 $1C $FFE $7000  stops {'rts': 17}
+  cmd 13 -> off 39308 ($998C)  accesses  1  regs $00  stops {'undecodable': 1}
+  cmd 14 -> off 13464 ($3498)  accesses 28  regs $04 $08 $0C $10 $14 $18 $1C $FFE $7000  stops {'rts': 17}
+  cmd 15 -> off 20744 ($5108)  accesses  5  regs $-1 $00  stops {'rewrite': 1, 'rts': 4}
+  total by register: $-1 x1 $00 x8 $04 x6 $08 x12 $0C x24 $10 x18 $14 x18 $18 x24 $1C x42 $FFE x6 $7000 x18
+  C2P ($38/$3C) reached: 0

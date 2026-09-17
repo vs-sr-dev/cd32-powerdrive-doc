@@ -1,0 +1,12 @@
+=== _work/unpacked/music.rnc.unp (58704 bytes) ===
+  hunk table: size=1 first=0 last=0
+    hunk 0: 14667 longwords (58668 bytes) mem=any
+  hunk 0 CODE     58668 bytes at file offset 32
+  TOTAL relocations: 0 over 58668 code bytes -> 0.00 per KB of code
+
+=== _work/unpacked/gmusic.rnc.unp (59768 bytes) ===
+  hunk table: size=1 first=0 last=0
+    hunk 0: 14933 longwords (59732 bytes) mem=any
+  hunk 0 CODE     59732 bytes at file offset 32
+  TOTAL relocations: 0 over 59732 code bytes -> 0.00 per KB of code
+

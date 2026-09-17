@@ -1,0 +1,21 @@
+astdat.bin top local maxima of the equality rate, lags 1..600:
+  lag   30  88.12 %
+  lag   60  86.26 %
+  lag   90  85.04 %
+  lag  120  84.06 %
+  lag  150  83.36 %
+  lag  180  82.66 %
+  lag  210  82.06 %
+  lag  240  81.44 %
+  lag  270  80.92 %
+  lag  300  80.38 %
+  lag  330  79.80 %
+  lag  360  79.20 %
+  lag  390  78.74 %
+  lag  420  78.35 %
+  lag  450  77.89 %
+  lag  480  77.30 %
+  lag  510  76.78 %
+  lag  540  76.42 %
+  lag  570  75.94 %
+  lag 1: 85.19 %

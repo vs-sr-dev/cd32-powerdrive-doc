@@ -1,0 +1,128 @@
+=== rboot.bin  (99510 bytes) ===
+-- load at off 216: a5 = $00B80000; walked 46 accesses; paths ended: jsr-indirect 1, rewrite 2, rts 30 --
+   $00B80004  x6   CDROM_INTREQ                       e.g. off   3448  and.l $4(a5), d0
+   $00B80008  x11  CDROM_INTENA                       e.g. off   3444  move.l $8(a5), d0
+   $00B80010  x2   CDROM_ADDRESS1 (DMA buffer)        e.g. off    466  move.l $10(a5), $5c(a6)
+   $00B80014  x2   CDROM_ADDRESS2 (cmd/resp buffer)   e.g. off    472  move.l $14(a5), $60(a6)
+   $00B80018  x1   CDROM_SUBCODE                      e.g. off   4114  move.b #$0, $18(a5)
+   $00B80019  x2   CDROM_TXINX                        e.g. off    478  move.b $19(a5), $75(a6)
+   $00B8001A  x4   CDROM_RXINX                        e.g. off   3628  sub.b $1a(a5), d0
+   $00B8001D  x3   CDROM_TXCMP                        e.g. off   3268  move.b d2, $1d(a5)
+   $00B8001F  x6   CDROM_RXCMP                        e.g. off   3624  move.b d0, $1f(a5)
+   $00B80020  x4   CDROM_DMA-PBX                      e.g. off   4044  clr.w $20(a5)
+   $00B80024  x5   CDROM_CONFIG                       e.g. off   4062  andi.l #$fbffffff, $24(a5)
+-- load at off 14968: a5 = $00B80000; walked 45 accesses; paths ended: jsr-indirect 1, rewrite 2, rts 30 --
+   $00B80004  x5   CDROM_INTREQ                       e.g. off  18198  and.l $4(a5), d0
+   $00B80008  x11  CDROM_INTENA                       e.g. off  18194  move.l $8(a5), d0
+   $00B80010  x2   CDROM_ADDRESS1 (DMA buffer)        e.g. off  15210  move.l $10(a5), $5c(a6)
+   $00B80014  x2   CDROM_ADDRESS2 (cmd/resp buffer)   e.g. off  15216  move.l $14(a5), $60(a6)
+   $00B80018  x1   CDROM_SUBCODE                      e.g. off  18828  move.b #$0, $18(a5)
+   $00B80019  x2   CDROM_TXINX                        e.g. off  15222  move.b $19(a5), $7b(a6)
+   $00B8001A  x4   CDROM_RXINX                        e.g. off  18350  sub.b $1a(a5), d0
+   $00B8001D  x3   CDROM_TXCMP                        e.g. off  18022  move.b d2, $1d(a5)
+   $00B8001F  x6   CDROM_RXCMP                        e.g. off  18346  move.b d0, $1f(a5)
+   $00B80020  x4   CDROM_DMA-PBX                      e.g. off  18758  clr.w $20(a5)
+   $00B80024  x5   CDROM_CONFIG                       e.g. off  18776  andi.l #$fbffffff, $24(a5)
+-- load at off 19984: a2 = $00B80030; walked 21 accesses; paths ended: rewrite 1, rts 6 --
+   $00B80030  x21  I2C port (NVRAM)                   e.g. off  20296  move.l d3, (a2)
+-- load at off 20100: a2 = $00B80030; walked 13 accesses; paths ended: rewrite 1, rts 6 --
+   $00B80030  x13  I2C port (NVRAM)                   e.g. off  20296  move.l d3, (a2)
+-- load at off 23428: a5 = $00B80000; walked 0 accesses; paths ended: rewrite 1, rts 1 --
+-- C2P port ($B80038/$B8003C) reached from an Akiko load: 0 --
+-- displacement $38/$3C on ANY address register (linear sweep): 94 candidates --
+   off    662  $3C(a6)  move.w #$500, $3c(a6)                last write to a6 at off 380
+   off    672  $3C(a6)  move.b #$7, $3c(a6)                  last write to a6 at off 380
+   off    848  $38(a6)  clr.l $38(a6)                        last write to a6 at off 380
+   off    856  $3C(a6)  move.w #$501, $3c(a6)                last write to a6 at off 380
+   off    902  $3C(a6)  move.l d0, $3c(a6)                   last write to a6 at off 380
+   off    930  $3C(a6)  move.b #$4, $3c(a6)                  last write to a6 at off 380
+   off    954  $38(a6)  tst.l $38(a6)                        last write to a6 at off 380
+   off    976  $3C(a6)  move.b #$3, $3c(a6)                  last write to a6 at off 380
+   off   1038  $38(a6)  or.l d0, $38(a6)                     last write to a6 at off 380
+   off   1050  $38(a6)  tst.l $38(a6)                        last write to a6 at off 380
+   off   1056  $3C(a6)  clr.l $3c(a6)                        last write to a6 at off 380
+   off   1072  $3C(a6)  move.b #$4, $3c(a6)                  last write to a6 at off 380
+   off   1088  $3C(a6)  move.b #$2, $3c(a6)                  last write to a6 at off 380
+   off   1156  $3C(a6)  move.w #$500, $3c(a6)                last write to a6 at off 380
+   off   1240  $3C(a6)  move.b #$2, $3c(a6)                  last write to a6 at off 380
+   off   1266  $3C(a6)  move.l #$1010000, $3c(a6)            last write to a6 at off 380
+   off   1462  $3C(a6)  move.w #$501, $3c(a6)                last write to a6 at off 380
+   off   1512  $3C(a6)  move.l d1, $3c(a6)                   last write to a6 at off 380
+   off   1516  $3C(a6)  move.b #$4, $3c(a6)                  last write to a6 at off 380
+   off   1556  $3C(a6)  move.b #$3, $3c(a6)                  last write to a6 at off 380
+   off   1580  $3C(a6)  move.b #$2, $3c(a6)                  last write to a6 at off 380
+   off   1634  $3C(a6)  move.b #$2, $3c(a6)                  last write to a6 at off 380
+   off   1668  $3C(a6)  move.b #$3, $3c(a6)                  last write to a6 at off 380
+   off   2702  $3C(a6)  move.w #$501, $3c(a6)                last write to a6 at off 2366
+   off   2736  $3C(a6)  move.b #$3, $3c(a6)                  last write to a6 at off 2366
+   off   2830  $3C(a6)  move.l d0, $3c(a6)                   last write to a6 at off 2366
+   off   2840  $3C(a6)  move.b #$4, $3c(a6)                  last write to a6 at off 2366
+   off   3194  $3C(a6)  move.b $3c(a6), d1                   last write to a6 at off 2366
+   off   3210  $3C(a6)  lea.l $3c(a6), a0                    last write to a6 at off 2366
+   off   3278  $3C(a6)  move.b $3c(a6), $7b(a6)              last write to a6 at off 2366
+   off   3936  $3C(a6)  move.w #$500, $3c(a6)                last write to a6 at off 2366
+   off   4070  $3C(a6)  move.w #$500, $3c(a6)                last write to a6 at off 2366
+   off   4090  $3C(a6)  move.b #$2, $3c(a6)                  last write to a6 at off 2366
+   off   4148  $3C(a6)  move.w d0, $3c(a6)                   last write to a6 at off 2366
+   off   7254  $38(a6)  clr.l $38(a6)                        last write to a6 at off 6710
+   off   7262  $38(a6)  move.l d1, $38(a6)                   last write to a6 at off 6710
+   off   7382  $38(a6)  clr.l $38(a6)                        last write to a6 at off 6710
+   off   7386  $3C(a6)  clr.l $3c(a6)                        last write to a6 at off 6710
+   off   9560  $38(a6)  move.l d1, $38(a6)                   last write to a6 at off 7778
+   off   9576  $3C(a6)  move.l d1, $3c(a6)                   last write to a6 at off 7778
+   off   9908  $38(a6)  move.l $38(a6), d1                   last write to a6 at off 7778
+   off   9914  $38(a6)  clr.l $38(a6)                        last write to a6 at off 7778
+   off   9922  $38(a6)  move.l d1, $38(a6)                   last write to a6 at off 7778
+   off   9958  $3C(a6)  move.l $13c(a0), $3c(a6)             last write to a6 at off 7778
+   off  11824  $38(a5)  lea.l $38(a5), a0                    last write to a5 at off 11742
+   off  12126  $38(a5)  lea.l $38(a5), a0                    last write to a5 at off 11950
+   off  12152  $38(a5)  lea.l $38(a5), a0                    last write to a5 at off 11950
+   off  15406  $3C(a6)  move.w #$500, $3c(a6)                last write to a6 at off 15130
+   off  15416  $3C(a6)  move.b #$7, $3c(a6)                  last write to a6 at off 15130
+   off  15592  $38(a6)  clr.l $38(a6)                        last write to a6 at off 15130
+   off  15600  $3C(a6)  move.w #$501, $3c(a6)                last write to a6 at off 15130
+   off  15646  $3C(a6)  move.l d0, $3c(a6)                   last write to a6 at off 15130
+   off  15674  $3C(a6)  move.b #$4, $3c(a6)                  last write to a6 at off 15130
+   off  15698  $38(a6)  tst.l $38(a6)                        last write to a6 at off 15130
+   off  15720  $3C(a6)  move.b #$3, $3c(a6)                  last write to a6 at off 15130
+   off  15782  $38(a6)  or.l d0, $38(a6)                     last write to a6 at off 15130
+   off  15794  $38(a6)  tst.l $38(a6)                        last write to a6 at off 15130
+   off  15800  $3C(a6)  clr.l $3c(a6)                        last write to a6 at off 15130
+   off  15816  $3C(a6)  move.b #$4, $3c(a6)                  last write to a6 at off 15130
+   off  15832  $3C(a6)  move.b #$2, $3c(a6)                  last write to a6 at off 15130
+   off  15900  $3C(a6)  move.w #$500, $3c(a6)                last write to a6 at off 15130
+   off  15984  $3C(a6)  move.b #$2, $3c(a6)                  last write to a6 at off 15130
+   off  16010  $3C(a6)  move.l #$1010000, $3c(a6)            last write to a6 at off 15130
+   off  16206  $3C(a6)  move.w #$501, $3c(a6)                last write to a6 at off 15130
+   off  16256  $3C(a6)  move.l d1, $3c(a6)                   last write to a6 at off 15130
+   off  16260  $3C(a6)  move.b #$4, $3c(a6)                  last write to a6 at off 15130
+   off  16300  $3C(a6)  move.b #$3, $3c(a6)                  last write to a6 at off 15130
+   off  16326  $3C(a6)  move.b #$2, $3c(a6)                  last write to a6 at off 15130
+   off  16352  $3C(a6)  move.w #$500, $3c(a6)                last write to a6 at off 15130
+   off  16408  $3C(a6)  move.b #$2, $3c(a6)                  last write to a6 at off 15130
+   off  16442  $3C(a6)  move.b #$3, $3c(a6)                  last write to a6 at off 15130
+   off  17456  $3C(a6)  move.w #$501, $3c(a6)                last write to a6 at off 17120
+   off  17490  $3C(a6)  move.b #$3, $3c(a6)                  last write to a6 at off 17120
+   off  17584  $3C(a6)  move.l d0, $3c(a6)                   last write to a6 at off 17120
+   off  17594  $3C(a6)  move.b #$4, $3c(a6)                  last write to a6 at off 17120
+   off  17948  $3C(a6)  move.b $3c(a6), d1                   last write to a6 at off 17120
+   off  17964  $3C(a6)  lea.l $3c(a6), a0                    last write to a6 at off 17120
+   off  18032  $3C(a6)  move.b $3c(a6), $78(a6)              last write to a6 at off 17120
+   off  18654  $3C(a6)  move.w #$500, $3c(a6)                last write to a6 at off 17120
+   off  18784  $3C(a6)  move.w #$500, $3c(a6)                last write to a6 at off 17120
+   off  18804  $3C(a6)  move.b #$2, $3c(a6)                  last write to a6 at off 17120
+   off  18862  $3C(a6)  move.w d0, $3c(a6)                   last write to a6 at off 17120
+   off  20854  $3C(a0)  move.b $3c(a0), d1                   last write to a0 at off 20840
+   off  21034  $3C(a0)  move.b d1, $3c(a0)                   last write to a0 at off 20840
+   off  62676  $3C(a7)  subi.b #$7c, $3c(a7, a7.l)           last write to a7 at off 61560
+   off  66844  $3C(a7)  move.w (a3)+, $3c(a7, a7.l)          last write to a7 at off 66412
+   off  70620  $3C(a0)  muls.w $3c(a0, d3.l), d4             last write to a0 at off 70554
+   off  82724  $38(a5)  divu.w $38(a5, d2.l), d4             last write to a5 at off 82718
+   off  87794  $3C(a1)  divs.w $3c(a1, a4.w), d7             last write to a1 at off 87770
+   off  88626  $38(a6)  move.b $38(a6, d1.l), $e05f.w        last write to a6 at off 88622
+   off  89868  $3C(a4)  subq.w #$6, $3c(a4, d4.l)            last write to a4 at off 88942
+   off  92168  $38(a4)  cmpa.l $38(a4), a0                   last write to a4 at off 90580
+   off  94618  $3C(a4)  move.w $3c(a4, a1.w), (a1)+          last write to a4 at off 94066
+   off  94904  $3C(a1)  cmpa.w $3c(a1, d4.w), a1             last write to a1 at off 94724
+
+TOTAL  C2P reached from an Akiko load: 0   $38/$3C candidates on any register: 94

@@ -1,0 +1,53 @@
+image size       : 78096384 bytes = 38133 sectors of 2048  (whole: True)
+descriptors      : 3
+   sector  16  type   1  primary
+   sector  17  type   1  primary
+   sector  18  type 255  terminator
+
+=== descriptor at sector 16, type 1 ===
+  system identifier             : 'CDTV'
+  volume identifier             : 'PowerDrive'
+  volume set identifier         : ''   (blank)
+  publisher identifier          : 'USGOLD'
+  data preparer identifier      : 'Rob Northen Computing, UK. Tel: + 44 428 707771 Fax: + 44 428 707772 - ISOCD 1.04 by Pantaray, Inc. USA -'
+  application identifier        : ''   (blank)
+  copyright file identifier     : ''   (blank)
+  abstract file identifier      : ''   (blank)
+  bibliographic file identifier : ''   (blank)
+  volume space size             : 37983 sectors = 77789184 bytes
+  volume set size               : 1
+  volume sequence number        : 1
+  logical block size            : 2048
+  path table                    : 20 bytes at sector 20 (L) / 19 (M)
+  creation date                 : 1992-12-21 15:14:49.00     GMT+00:00 raw b'1992122115144900'
+  modification date             : (unset)                    GMT+00:00 raw b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+  expiration date               : (unset)                    GMT+00:00 raw b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+  effective date                : (unset)                    GMT+00:00 raw b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+  file structure version        : 1
+  root directory record         : extent 25622, 8192 bytes, 1992-12-21 15:12:16 GMT+00:00
+  root date raw                 : 5C 0C 15 0F 0C 10 00
+  application use (512 B)       : b'\x00FS\x00\x00TM\x00\x14\x00\x00\x08\x00\x00\x00\x00\x15\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+
+=== descriptor at sector 17, type 1 ===
+  system identifier             : 'CDTV'
+  volume identifier             : 'PowerDrive'
+  volume set identifier         : ''   (blank)
+  publisher identifier          : 'USGOLD'
+  data preparer identifier      : 'Rob Northen Computing, UK. Tel: + 44 428 707771 Fax: + 44 428 707772 - ISOCD 1.04 by Pantaray, Inc. USA -'
+  application identifier        : ''   (blank)
+  copyright file identifier     : ''   (blank)
+  abstract file identifier      : ''   (blank)
+  bibliographic file identifier : ''   (blank)
+  volume space size             : 37983 sectors = 77789184 bytes
+  volume set size               : 1
+  volume sequence number        : 1
+  logical block size            : 2048
+  path table                    : 20 bytes at sector 20 (L) / 19 (M)
+  creation date                 : 1992-12-21 15:14:49.00     GMT+00:00 raw b'1992122115144900'
+  modification date             : (unset)                    GMT+00:00 raw b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+  expiration date               : (unset)                    GMT+00:00 raw b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+  effective date                : (unset)                    GMT+00:00 raw b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+  file structure version        : 1
+  root directory record         : extent 25622, 8192 bytes, 1992-12-21 15:12:16 GMT+00:00
+  root date raw                 : 5C 0C 15 0F 0C 10 00
+  application use (512 B)       : b'\x00FS\x00\x00TM\x00\x14\x00\x00\x08\x00\x00\x00\x00\x15\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'

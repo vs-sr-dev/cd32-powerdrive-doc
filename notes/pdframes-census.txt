@@ -1,0 +1,9 @@
+pair     dat bytes   pal bytes  frames  pal rem  frame bytes  rem  geometry (w x h x planes + pad)
+ast        3131392       13344     139        0        22528    0  240 x 150 x 5 + 28
+cel        1847296        7872      82        0        22528    0  240 x 150 x 5 + 28
+cli        1869824        7968      83        0        22528    0  240 x 150 x 5 + 28
+cos        1802240        7680      80        0        22528    0  240 x 150 x 5 + 28
+fia        1847296        7872      82        0        22528    0  240 x 150 x 5 + 28
+min        2635776       11232     117        0        22528    0  240 x 150 x 5 + 28
+usg        9236480       78720     820        0        11264    0  224 x 80 x 5 + 64
+7 of 7 pairs present; 1403 frames; 22370304 frame bytes

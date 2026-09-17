@@ -1,0 +1,6 @@
+=== _work/files/rally (476 bytes) ===
+  hunk table: size=1 first=0 last=0
+    hunk 0: 110 longwords (440 bytes) mem=any
+  hunk 0 CODE     440 bytes at file offset 32
+  TOTAL relocations: 0 over 440 code bytes -> 0.00 per KB of code
+

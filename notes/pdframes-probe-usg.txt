@@ -1,0 +1,8 @@
+usgdat.bin  frame 11264 bytes
+  equality-rate peaks (lag: %): 28: 96.5, 9: 96.4, 18: 96.2, 37: 95.8, 45: 95.6, 56: 95.6
+  row stride = 28 bytes = 224 px
+  rows of that stride in a frame: 402; deepest row-pair dips after row: 74 (21.4 %), 75 (14.3 %), 77 (17.9 %), 256 (0.0 %), 384 (0.0 %)
+  4 planes -> equality at the plane boundaries: [100.0, 57.1, 100.0]
+  5 planes -> equality at the plane boundaries: [100.0, 100.0, 100.0, 100.0]
+  6 planes -> equality at the plane boundaries: [100.0, 100.0, 35.7, 100.0, 100.0]
+  8 planes -> equality at the plane boundaries: [100.0, 100.0, 100.0, 57.1, 100.0, 100.0, 100.0]

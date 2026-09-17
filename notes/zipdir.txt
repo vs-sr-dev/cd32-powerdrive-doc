@@ -1,0 +1,69 @@
+archive          : _work/files/PD100295.ZIP
+file size        : 70108 bytes
+EOCD at offset   : 70086  (22 bytes from the end)
+disks            : this 0, cd starts on 0
+entries          : 2 on this disk, 2 total
+central directory: 110 bytes at offset 69976
+archive comment  : 0 bytes 
+ZIP64 locator    : absent
+central directory read: 110 bytes
+
+members parsed   : 2  (header said 2)
+
+directory entries: 0
+file entries     : 2
+compressed total : 69898 bytes
+uncompressed tot : 70343 bytes
+whole-archive ratio: 1.0064 : 1  (saves 0.63 %)
+central dir + eocd + local headers overhead: 210 bytes
+
+compression methods:
+  deflate    ( 8)       2 files           70343 ->          69898  1.006:1
+
+version made by (upper byte = host system):
+  0x0014  host 0 MS-DOS/FAT    zip spec 2.0   x2
+version needed:
+  2.0  x2
+general purpose flags:
+  0x0000  x2
+extra-field lengths:
+  0 bytes  x2
+
+extensions inside the archive (by uncompressed bytes):
+  .rnc            2           70343 ->          69898  100.00 %  1.01:1
+  ... 1 extensions total
+
+top-level entries inside the archive:
+  RMENUS.RNC                                    1 files           37637 bytes
+  WALT.RNC                                      1 files           32706 bytes
+
+second-level entries (first two path components):
+  RMENUS.RNC                                              1           37637
+  WALT.RNC                                                1           32706
+  ... 2 distinct
+
+DOS timestamps inside the archive:
+  members with a parseable date: 2 of 2
+  oldest : 1984-02-10 11:50:46
+  newest : 1992-12-21 17:32:22
+  spread : 3237 days, 5:41:36
+  distinct values: 2
+    1984-02-10 11:50:46  x1
+    1992-12-21 17:32:22  x1
+  by month:
+    1984-02  x1
+    1992-12  x1
+
+duplicate content, by (CRC, uncompressed size):
+  distinct (crc,size) pairs: 2
+  pairs appearing more than once: 0
+  members that share a pair with another: 0
+  bytes those duplicates account for (uncompressed): 0
+
+zero-length members: 0
+largest members:
+           37637 ->          37361  deflate  RMENUS.RNC
+           32706 ->          32537  deflate  WALT.RNC
+
+absolute-looking paths inside member names: 0
+member names containing a backslash: 0

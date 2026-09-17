@@ -1,0 +1,32 @@
+== rboot.bin 99510 bytes
+   d16(a5) with d16=$38: 3 candidate words  at 11824, 12126, 12152
+   d16(a5) with d16=$3C: 0 candidate words
+   d16(a5) with d16=$30: 3 candidate words  at 12034, 12332, 14124
+   d16(a5) with d16=$04: 12 candidate words  at 3448, 3476, 3484, 3636, 3912, 3988, 14598, 18198, 18220, 18358, 18630, 18702
+   d16(a5) with d16=$08: 11 candidate words  at 3444, 3466, 12006, 12022, 12274, 12342, 13360, 13960, 14102, 18194, 18216
+   d16(a5) with d16=$24: 4 candidate words  at 572, 588, 15316, 15332
+   d16(a5) with d16=$28: 0 candidate words
+== walt.rnc.unp 95188 bytes
+   d16(a5) with d16=$38: 0 candidate words
+   d16(a5) with d16=$3C: 0 candidate words
+   d16(a5) with d16=$30: 0 candidate words
+   d16(a5) with d16=$04: 13 candidate words  at 70040, 70292, 70564, 70810, 71086, 71346, 71624, 71878, 72142, 72308, 78494, 79762
+   d16(a5) with d16=$08: 14 candidate words  at 69918, 69922, 70000, 70252, 70530, 70776, 71046, 71306, 71590, 71844, 72114, 72220
+   d16(a5) with d16=$24: 0 candidate words
+   d16(a5) with d16=$28: 0 candidate words
+== music.rnc.unp 58704 bytes
+   d16(a5) with d16=$38: 0 candidate words
+   d16(a5) with d16=$3C: 0 candidate words
+   d16(a5) with d16=$30: 11 candidate words  at 4614, 4634, 5918, 7904, 11252, 11280, 11290, 11714, 11742, 11752, 15414
+   d16(a5) with d16=$04: 0 candidate words
+   d16(a5) with d16=$08: 0 candidate words
+   d16(a5) with d16=$24: 0 candidate words
+   d16(a5) with d16=$28: 3 candidate words  at 4602, 15680, 16034
+== rmenus.rnc.unp 103232 bytes
+   d16(a5) with d16=$38: 1 candidate words  at 930
+   d16(a5) with d16=$3C: 0 candidate words
+   d16(a5) with d16=$30: 0 candidate words
+   d16(a5) with d16=$04: 7 candidate words  at 31324, 32266, 32366, 32488, 32498, 32720, 32962
+   d16(a5) with d16=$08: 1 candidate words  at 32304
+   d16(a5) with d16=$24: 0 candidate words
+   d16(a5) with d16=$28: 0 candidate words

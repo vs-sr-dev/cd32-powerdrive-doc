@@ -1,0 +1,58 @@
+0000A800  *************************************************
+0000A832  *                                               *
+0000A864  * Copyright 
+0000A871   1993 - Commodore Electronics Ltd. *
+0000A896  *              All rights reserved.             *
+0000A8C8  *                                               *
+0000A8FA  *       CCCC    TM                              *
+0000A92C  *     CCCCCC                                    *
+0000A95E  *   CCCCCCCC                                    *
+0000A990  *   CCCCCC  //////                              *
+0000A9C2  *  CCCCC    /////   The Commodore logo is a     *
+0000A9F4  *  CCCC     ////    registered trademark of     *
+0000AA26  *  CCCC             Commodore Electronics Ltd.  *
+0000AA58  *  CCCC             in the U.S. and many other  *
+0000AA8A  *  CCCC     \\\\    countries.                  *
+0000AABC  *  CCCCC    \\\\\                               *
+0000AAEE  *   CCCCCC  \\\\\\                              *
+0000AB20  *   CCCCCCCC                                    *
+0000AB52  *     CCCCCC                                    *
+0000AB84  *       CCCC                                    *
+0000ABB6  *                                               *
+0000ABE8  *                                               *
+0000AC1A  *************************************************
+0000AC5C  exec
+0000ACB4  "A")
+0000AD23  &"P 
+0000AD40  Nu"h
+0000AD64  $_    NuA
+0000AD7E  _intena
+0000ADA2  _LVOWait
+0000ADB6  _LVOSignal
+0000ADCE  NewList
+0000ADE2  _LVOCause
+0000ADFA  FindNode
+0000AE0E  Permit
+0000AE22  AddNode
+0000AE36  AddPort
+0000AE46  GetMsg
+0000AE56  PutMsg
+0000AE66  FindPort
+0000AE76  ReplyMsg
+0000AE86  WaitPort
+0000AE9E  AddPort
+0000AEAE  pm_call
+0000AEBE  pm_exit
+0000AECE  pm_signal
+0000AEE2  REMHEAD.033
+0000AEF6  wp_wait
+0000AF06  wp_exit
+0000AF16  GetMsg
+0000AF26  PutMsg
+0000AF36  FindPort
+0000AF46  ENABLE.031
+0000AF5A  ENABLE.032
+0000AF6E  ENABLE.034
+0000AF82  PutMsg1
+0000AF92  ReplyMsg
+0000AFA2  WaitPort

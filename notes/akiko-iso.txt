@@ -1,0 +1,6 @@
+_work/powerdrive.iso                      B80038=0  B8003C=0  C0DE0000=6  ptrload=3  bare 00B800=303
+       pointer load at 0x40df8d8 opcode 0x4bf9
+       pointer load at 0x40e3278 opcode 0x4bf9
+       pointer load at 0x40e5384 opcode 0x4bf9
+----------------------------------------------------------------------------------------------------
+TOTAL  B80038=0  B8003C=0  C0DE0000=6  ptrload=3  bare 00B800=303

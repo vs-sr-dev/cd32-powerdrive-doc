@@ -1,0 +1,11 @@
+astdat.bin  frames  139  frame0: distinct 217 max 255  >31:  13450 of 22528   whole file: distinct 256 max 255 >31 62.22 %
+celdat.bin  frames   82  frame0: distinct 238 max 255  >31:  17196 of 22528   whole file: distinct 256 max 255 >31 72.98 %
+clidat.bin  frames   83  frame0: distinct 235 max 255  >31:  13961 of 22528   whole file: distinct 256 max 255 >31 66.87 %
+cosdat.bin  frames   80  frame0: distinct 217 max 255  >31:  16480 of 22528   whole file: distinct 256 max 255 >31 67.11 %
+fiadat.bin  frames   82  frame0: distinct 229 max 255  >31:  16198 of 22528   whole file: distinct 256 max 255 >31 69.35 %
+mindat.bin  frames  117  frame0: distinct 230 max 255  >31:  13203 of 22528   whole file: distinct 256 max 255 >31 63.49 %
+usgdat.bin  frames  820  frame0: distinct 115 max 255  >31:   3710 of 11264   whole file: distinct 256 max 255 >31 33.76 %
+astpal.bin first 96 bytes as 32 RGB triples: 000000 a42900 b42900 ac2900 5a4a41 101010 ee3120 c58383 6a1800 b4d5cd c52900 5a2910 f62900 f62908 c54131 bd2900 102929 311008 e62900 c5aca4 102918 102931 082918 ee5a62 cd2900 a42908 ff2908 ac1800 000000 000018 100000 e6e6e6
+   max byte 255  bytes > 0xF0: 1273  low-nibble-zero share: 27.83 %
+usgpal.bin first 96 bytes as 32 RGB triples: 100818 080820 001029 00184a 001039 001031 001841 000820 001041 000831 000829 000839 000020 000010 100820 000008 000018 000029 080010 080008 000000 080018 001852 000000 000000 000000 000000 000000 000000 000000 000000 000000
+   max byte 255  bytes > 0xF0: 1929  low-nibble-zero share: 30.25 %

@@ -1,0 +1,405 @@
+=== ariz.rnc.unp  (62702 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 3 candidates --
+=== ariz2.rnc.unp  (72098 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 3 candidates --
+=== ariz3.rnc.unp  (114634 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== ariz4.rnc.unp  (73674 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== ariz5.rnc.unp  (126666 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 7 candidates --
+=== ariz6.rnc.unp  (86154 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 2 candidates --
+=== astra.rnc.unp  (57472 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== aust.rnc.unp  (77302 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 4 candidates --
+=== aust2.rnc.unp  (132770 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 10 candidates --
+=== aust3.rnc.unp  (71914 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== aust4.rnc.unp  (132810 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 11 candidates --
+=== aust5.rnc.unp  (99766 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 3 candidates --
+=== aust6.rnc.unp  (132554 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 6 candidates --
+=== celica.rnc.unp  (61572 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== clio.rnc.unp  (55272 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== comp.rnc.unp  (43682 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 3 candidates --
+=== comp1.rnc.unp  (32928 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== cors1.rnc.unp  (122506 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 17 candidates --
+=== cors2.rnc.unp  (122274 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 16 candidates --
+=== cors3.rnc.unp  (86186 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 6 candidates --
+=== cors5.rnc.unp  (101782 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 28 candidates --
+=== cors6.rnc.unp  (67522 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 8 candidates --
+=== cossie.rnc.unp  (59932 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 2 candidates --
+=== credits.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== des1.rnc.unp  (41762 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 6 candidates --
+=== des2.rnc.unp  (64458 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 3 candidates --
+=== des3.rnc.unp  (114762 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 11 candidates --
+=== des4.rnc.unp  (59042 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 8 candidates --
+=== des5.rnc.unp  (86734 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 8 candidates --
+=== desert.rnc.unp  (62370 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== dskill.rnc.unp  (61080 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 2 candidates --
+=== enda.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 2 candidates --
+=== endb.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== farizo2.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== farizo3.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== farizo4.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== farizo5.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== farizo6.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== faust2.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== faust3.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== faust4.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== faust5.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== faust6.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fcors1.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fcors2.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fcors3.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fcors5.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fcors6.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fdsrt1.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fdsrt2.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fdsrt3.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fdsrt4.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fdsrt5.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== ffinl1.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== ffinl2.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== ffinl3.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== ffinl4.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 2 candidates --
+=== ffinl5.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== ffinl6.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 2 candidates --
+=== fforest1.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fforest2.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fforest3.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fforest4.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fgbr1.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fgbr2.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 2 candidates --
+=== fgbr3.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fiat.rnc.unp  (55352 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fin.rnc.unp  (85324 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 2 candidates --
+=== fin1.rnc.unp  (70602 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 2 candidates --
+=== fin2.rnc.unp  (94218 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fin3.rnc.unp  (63126 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fin4.rnc.unp  (88994 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fin5.rnc.unp  (75062 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fin6.rnc.unp  (85962 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== flags.rnc.unp  (3072 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fmonte1.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fmonte2.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fmonte3.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fmonte4.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== forest.rnc.unp  (79380 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 5 candidates --
+=== forest1.rnc.unp  (65934 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== forest2.rnc.unp  (66412 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== forest3.rnc.unp  (77716 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== forest4.rnc.unp  (64350 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fsarz.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fsau1.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fsau2.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fscor.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fsdst.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fsft1.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fsnow1.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== fsnow2.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fsnow2a.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fsnow2b.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fsnow4.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fsnow5.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== fssnw.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== gbr.rnc.unp  (75058 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 2 candidates --
+=== gbr1.rnc.unp  (89546 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== gbr2.rnc.unp  (75606 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== gbr3.rnc.unp  (132554 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== gmusic.rnc.unp  (59768 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 11 candidates --
+=== main.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== mini.rnc.unp  (50672 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== monte.rnc.unp  (65840 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 3 candidates --
+=== monte1.rnc.unp  (77218 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 9 candidates --
+=== monte2.rnc.unp  (66702 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 6 candidates --
+=== monte3.rnc.unp  (97718 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 16 candidates --
+=== monte4.rnc.unp  (75210 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 4 candidates --
+=== music.rnc.unp  (58704 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 43 candidates --
+=== options.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 3 candidates --
+=== rmenus.rnc.unp  (103232 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 2 candidates --
+=== rtimes.rnc.unp  (27116 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 6 candidates --
+=== sarea1.rnc.unp  (26136 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== sarea2.rnc.unp  (26136 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== sarz.rnc.unp  (42486 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== sau1.rnc.unp  (35574 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== sau2.rnc.unp  (42486 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== scor.rnc.unp  (26358 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== sel.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== sft1.rnc.unp  (17718 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== shaust2.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== snow1.rnc.unp  (132554 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== snow2.rnc.unp  (75720 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== snow2b.rnc.unp  (75720 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== snow4.rnc.unp  (86442 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== snow5.rnc.unp  (76002 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== sskill.rnc.unp  (50518 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 3 candidates --
+=== ssnw.rnc.unp  (42486 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== tskill.rnc.unp  (60124 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 4 candidates --
+=== walt.rnc.unp  (95188 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 2 candidates --
+=== weather.rnc.unp  (3840 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== wire.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 1 candidates --
+=== world3.rnc.unp  (81920 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 0 candidates --
+=== xopt.rnc.unp  (51200 bytes) ===
+-- no Akiko load in this file: nothing to walk --
+-- displacement $38/$3C on ANY address register (linear sweep): 3 candidates --

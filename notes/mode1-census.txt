@@ -1,0 +1,57 @@
+========================================================================
+MODE 1 RAW SECTOR CENSUS  Power Drive (Europe) (En,Fr,De,Es,It).bin
+========================================================================
+sectors                              38133
+bytes                                89688816
+frame overhead 304 x sectors         11592432  (12.9252 %)
+  of which ECC 276 x sectors         10524708  (11.7347 %)
+
+-- sync ------------------------------------------------------------
+  correct 00 FF*10 00                38132 / 38133
+
+-- mode byte -------------------------------------------------------
+  mode 1                                  38132  (99.9974 %)
+  mode 164                                    1  (0.0026 %)
+
+-- header MSF ------------------------------------------------------
+  non-BCD                            1
+  header != LBA+150                  0
+
+-- EDC (over bytes 0..2063) ----------------------------------------
+  sectors checked                    38133 / 38133
+  mismatches                         2
+    first [38131, 38132]
+
+-- ECC (ECMA-130 P and Q over 12..2075) ----------------------------
+  sectors checked                    38133 / 38133
+  P parity mismatches                2
+  Q parity mismatches                2
+
+-- reserved field 2068..2075 ---------------------------------------
+  non-zero                           2 / 38133
+
+-- user area -------------------------------------------------------
+  sectors with 2048 zero bytes       26078  (68.3870 %)
+  runs of consecutive zero-user sectors  262
+    LBA 0 .. 15   (16 sectors)
+    LBA 22 .. 25621   (25600 sectors)
+    LBA 30073 .. 30073   (1 sectors)
+    LBA 30077 .. 30077   (1 sectors)
+    LBA 30081 .. 30081   (1 sectors)
+    LBA 30085 .. 30085   (1 sectors)
+    LBA 30089 .. 30089   (1 sectors)
+    LBA 30093 .. 30093   (1 sectors)
+    LBA 30097 .. 30097   (1 sectors)
+    LBA 30101 .. 30101   (1 sectors)
+    ...
+    LBA 37825 .. 37825   (1 sectors)
+    LBA 37829 .. 37829   (1 sectors)
+    LBA 37836 .. 37836   (1 sectors)
+    LBA 37840 .. 37840   (1 sectors)
+    LBA 37847 .. 37847   (1 sectors)
+    LBA 37851 .. 37851   (1 sectors)
+    LBA 37858 .. 37858   (1 sectors)
+    LBA 37862 .. 37862   (1 sectors)
+    LBA 37869 .. 37869   (1 sectors)
+    LBA 37951 .. 38130   (180 sectors)
+

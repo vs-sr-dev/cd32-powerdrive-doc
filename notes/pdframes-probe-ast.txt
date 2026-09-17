@@ -1,0 +1,8 @@
+astdat.bin  frame 22528 bytes
+  equality-rate peaks (lag: %): 30: 88.1, 60: 86.3, 90: 85.0, 120: 84.1, 150: 83.4, 180: 82.7
+  row stride = 30 bytes = 240 px
+  rows of that stride in a frame: 750; deepest row-pair dips after row: 90 (56.7 %), 121 (56.7 %), 225 (56.7 %), 241 (56.7 %), 300 (0.0 %)
+  4 planes -> equality at the plane boundaries: [100.0, 63.3, 66.7]
+  5 planes -> equality at the plane boundaries: [100.0, 0.0, 100.0, 100.0]
+  6 planes -> equality at the plane boundaries: [90.0, 56.7, 76.7, 100.0, 100.0]
+  8 planes -> equality at the plane boundaries: [96.7, 100.0, 100.0, 73.3, 100.0, 66.7, 100.0]

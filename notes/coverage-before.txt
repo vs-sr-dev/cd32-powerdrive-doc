@@ -1,0 +1,19 @@
+denominator : 161 files, 25080102 bytes -- every file under _work/files, classified BY MAGIC
+
+  bucket      files        bytes      share  format
+  specified       1        70108    0.2795 %  ZIP archive (PKWARE APPNOTE)
+  specified       1            7    0.0000 %  plain text, ASCII
+  opaque        159     25009987   99.7204 %  not identified by any signature this tool knows
+
+  specified     2 files        70115 bytes     0.2796 % of 25080102
+  decoded       0 files            0 bytes     0.0000 % of 25080102
+  derived       0 files            0 bytes     0.0000 % of 25080102
+  opaque      159 files     25009987 bytes    99.7204 % of 25080102
+  SUM         161 files     25080102 bytes   100.0000 %
+  against the denominator 25080102          RESIDUE 0
+
+  The SUM row is an ACCOUNTING figure and not a coverage figure.
+  It answers 'do the bytes add up to the object'. It does not
+  answer 'how much of this can be checked against something outside
+  it', because SPECIFIED and DECODED carry warrants of different
+  strength and DERIVED carries none but this session's.

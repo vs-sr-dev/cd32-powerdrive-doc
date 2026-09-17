@@ -1,0 +1,10 @@
+# the disc image and everything extracted from it are not redistributed
+*.bin
+*.cue
+*.iso
+_pre/
+_work/
+prompt.txt
+.claude/
+tools/__pycache__/
+__pycache__/

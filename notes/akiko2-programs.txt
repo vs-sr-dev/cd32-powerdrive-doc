@@ -1,0 +1,12 @@
+=== Akiko base/pointer loads (all 8 address registers) ===
+  rboot.bin                off    216  lea/movea $00B80000, a5
+  rboot.bin                off  14968  lea/movea $00B80000, a5
+  rboot.bin                off  19984  lea/movea $00B80030, a2
+  rboot.bin                off  20100  lea/movea $00B80030, a2
+  rboot.bin                off  23428  lea/movea $00B80000, a5
+
+=== byte-pattern counts (context only) ===
+  B80038         0
+  B8003C         0
+  C0DE0000       0
+  bare 00B800xx  6

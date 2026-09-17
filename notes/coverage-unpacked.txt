@@ -1,0 +1,19 @@
+denominator : 135 files, 8533036 bytes -- every file under _work/unpacked, classified BY MAGIC
+
+  bucket      files        bytes      share  format
+  specified       2       118472    1.3884 %  AmigaDOS hunk file (Commodore, AmigaDOS Technical Reference Manual) -- hunk table arithmetic checked
+  derived        59      3020800   35.4012 %  headerless 320-px planar screen (64,000 / 51,200 / 6 x 65,536 bytes) -- row stride 40 measured on the head, geometry read in docs/05
+  opaque         74      5393764   63.2104 %  not identified by any signature this tool knows
+
+  specified     2 files       118472 bytes     1.3884 % of 8533036
+  decoded       0 files            0 bytes     0.0000 % of 8533036
+  derived      59 files      3020800 bytes    35.4012 % of 8533036
+  opaque       74 files      5393764 bytes    63.2104 % of 8533036
+  SUM         135 files      8533036 bytes   100.0000 %
+  against the denominator 8533036          RESIDUE 0
+
+  The SUM row is an ACCOUNTING figure and not a coverage figure.
+  It answers 'do the bytes add up to the object'. It does not
+  answer 'how much of this can be checked against something outside
+  it', because SPECIFIED and DECODED carry warrants of different
+  strength and DERIVED carries none but this session's.

@@ -1,0 +1,35 @@
+denominator : 161 files, 25080102 bytes -- every file under _work/files, classified BY MAGIC
+
+  bucket      files        bytes      share  format
+  specified       1        70108    0.2795 %  ZIP archive (PKWARE APPNOTE)
+  specified       1         1172    0.0047 %  Workbench icon, DiskObject (Commodore icon.library, RKM)
+  specified       1          476    0.0019 %  AmigaDOS hunk file (Commodore, AmigaDOS Technical Reference Manual) -- hunk table arithmetic checked
+  specified       1            7    0.0000 %  plain text, ASCII
+  decoded       135      1626621    6.4857 %  RNC ProPack method 1 (Rob Northen; unpublished, read by third parties; rnc.py) -- packed length closes on the file
+  derived         1      9236480   36.8279 %  headerless planar frames, 820 x 11264 bytes, one 32-colour RGB888 palette per frame in the sibling *pal.bin -- closed by arithmetic and a render (pdframes.py)
+  derived         2      3694592   14.7312 %  headerless planar frames, 82 x 22528 bytes, one 32-colour RGB888 palette per frame in the sibling *pal.bin -- closed by arithmetic and a render (pdframes.py)
+  derived         1      3131392   12.4856 %  headerless planar frames, 139 x 22528 bytes, one 32-colour RGB888 palette per frame in the sibling *pal.bin -- closed by arithmetic and a render (pdframes.py)
+  derived         1      2635776   10.5094 %  headerless planar frames, 117 x 22528 bytes, one 32-colour RGB888 palette per frame in the sibling *pal.bin -- closed by arithmetic and a render (pdframes.py)
+  derived         1      1869824    7.4554 %  headerless planar frames, 83 x 22528 bytes, one 32-colour RGB888 palette per frame in the sibling *pal.bin -- closed by arithmetic and a render (pdframes.py)
+  derived         1      1802240    7.1859 %  headerless planar frames, 80 x 22528 bytes, one 32-colour RGB888 palette per frame in the sibling *pal.bin -- closed by arithmetic and a render (pdframes.py)
+  derived         7       777216    3.0989 %  headerless 320-px planar screen (64,000 / 51,200 / 6 x 65,536 bytes) -- row stride 40 measured on the head, geometry read in docs/05
+  derived         1        99510    0.3968 %  raw 68000 code, no hunk header: lea $DFF000,a6 then DMACON/INTENA -- a machine take-over, read in docs/03
+  derived         1        78720    0.3139 %  per-frame palettes, 820 x 96 bytes (32 x RGB888) for the sibling *dat.bin -- closed by arithmetic (pdframes.py)
+  derived         2        15744    0.0628 %  per-frame palettes, 82 x 96 bytes (32 x RGB888) for the sibling *dat.bin -- closed by arithmetic (pdframes.py)
+  derived         1        13344    0.0532 %  per-frame palettes, 139 x 96 bytes (32 x RGB888) for the sibling *dat.bin -- closed by arithmetic (pdframes.py)
+  derived         1        11232    0.0448 %  per-frame palettes, 117 x 96 bytes (32 x RGB888) for the sibling *dat.bin -- closed by arithmetic (pdframes.py)
+  derived         1         7968    0.0318 %  per-frame palettes, 83 x 96 bytes (32 x RGB888) for the sibling *dat.bin -- closed by arithmetic (pdframes.py)
+  derived         1         7680    0.0306 %  per-frame palettes, 80 x 96 bytes (32 x RGB888) for the sibling *dat.bin -- closed by arithmetic (pdframes.py)
+
+  specified     4 files        71763 bytes     0.2861 % of 25080102
+  decoded     135 files      1626621 bytes     6.4857 % of 25080102
+  derived      22 files     23381718 bytes    93.2282 % of 25080102
+  opaque        0 files            0 bytes     0.0000 % of 25080102
+  SUM         161 files     25080102 bytes   100.0000 %
+  against the denominator 25080102          RESIDUE 0
+
+  The SUM row is an ACCOUNTING figure and not a coverage figure.
+  It answers 'do the bytes add up to the object'. It does not
+  answer 'how much of this can be checked against something outside
+  it', because SPECIFIED and DECODED carry warrants of different
+  strength and DERIVED carries none but this session's.

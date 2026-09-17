@@ -1,0 +1,13 @@
+PD100295.ZIP : 2 members
+  version made by : 0x0014 x2 (zip spec 2.0, host 0)
+  UT extra fields : 0 of 2 members
+
+  name           DOS field           UT field (UTC)      
+  RMENUS.RNC     1984-02-10 11:50:46 -                   
+  WALT.RNC       1992-12-21 17:32:22 -                   
+
+
+  The DOS field has no timezone and two-second resolution; it is
+  the clock the packer copied from the file. The UT field is the
+  repackager's UTC. The on-disk mtime is whatever unzip wrote on
+  the machine that extracted this copy. Only the first is 1994's.

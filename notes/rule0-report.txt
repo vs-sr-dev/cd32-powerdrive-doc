@@ -1,0 +1,15 @@
+shell calls seen by the hook : 203
+  allowed                    : 199
+  REFUSED as rule-0          : 4
+      inline program         3
+      in-place edit script   1
+
+the refusals, in order:
+  2026-09-17T20:39:06  inline program python -c "print('this must be refused by rule 0')"
+  2026-09-17T20:39:50  inline program cd _work/cd32tools-collisions && for f in budget timeline strs orphans strdump planar ilbm m68k; do echo "=== $f.py"; se
+  2026-09-17T20:55:56  in-place edit script sed -i.bak 's/for table in (0x188, 0x188 + 14968 - 216):/for table in (0x188, 0x3B20, 0x338C):/' _work/dispatch16.py 2>/
+  2026-09-17T21:23:56  inline program mkdir -p notes && cp _work/mode1-census2.txt notes/mode1-census.txt && cp _work/iso-vd.txt _work/iso-gaps.txt _work/iso-
+
+A rule 0 violation that reaches the shell is a hook failure.
+A rule 0 violation that is REFUSED is the hook working, and the
+count of refusals is how many times the habit still fired.

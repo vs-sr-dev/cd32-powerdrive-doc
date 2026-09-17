@@ -1,0 +1,12 @@
+slot 0: body sha1 f649773680d5 -> offneon.bit; tail 1536 bytes zero: True; body zero share 64.9 %
+        nearest .bit by sampled equality: offneon.bit 100.0 %
+slot 1: body sha1 af93e942338a -> fullneon.bit; tail 1536 bytes zero: True; body zero share 64.8 %
+        nearest .bit by sampled equality: fullneon.bit 100.0 %
+slot 2: body sha1 67b768a9fe52 -> no .bit matches; tail 1536 bytes zero: True; body zero share 64.8 %
+        nearest .bit by sampled equality: denton3.bit 66.6 %
+slot 3: body sha1 29f3f51c1bd1 -> no .bit matches; tail 1536 bytes zero: True; body zero share 64.8 %
+        nearest .bit by sampled equality: offneon.bit 49.7 %
+slot 4: body sha1 ef80cb6f51b2 -> no .bit matches; tail 1536 bytes zero: True; body zero share 64.7 %
+        nearest .bit by sampled equality: denton6.bit 45.9 %
+slot 5: body sha1 835cd1506862 -> no .bit matches; tail 1536 bytes zero: True; body zero share 46.8 %
+        nearest .bit by sampled equality: denton6.bit 35.6 %

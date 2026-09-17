@@ -1,0 +1,8 @@
+namespaces        : 1 (primary only)
+image sectors     : 38133
+volume space size : 37983  (image has 150 more)
+sectors claimed   : 12350
+sectors unclaimed : 25783
+unclaimed runs    : 2
+   sector      21  x25601    NON-ZERO  2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A
+   sector   37951  x182      NON-ZERO  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
